@@ -1,0 +1,12 @@
+{
+  "name": "fishsense-ai",
+  "version": "2.0.0",
+  "description": "FishSense AI — India's Intelligent Fishing Assistant",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "start": "cd backend && npm start"
+  },
+  "keywords": ["fishing", "india", "ai", "location"]
+}
